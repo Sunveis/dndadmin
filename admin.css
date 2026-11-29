@@ -1,0 +1,101 @@
+.mainhead {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+	background-color: black;
+	
+}
+
+nav ul {
+	display: flex;
+	gap: 25px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	text-decoration: none;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+}
+
+
+.text{
+    color: white;
+}
+.admin_and_exit {
+	display: flex;
+	align-items: center;
+	gap: 25px;
+}
+
+.admin_and_exit ul {
+	display: flex;
+	gap: 15px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.admin_and_exit button {
+	padding: 10px 20px;
+	background-color: #14100E;
+	color: white;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.tips_stat{
+    margin-left: 200px;
+    margin-top: 100px;
+}
+.status button,
+.tips button{
+    padding: 10px 20px;
+    margin-bottom: 20px;
+	background-color: #14100E;
+    gap:5px;
+	color: white;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.requestsdiv{
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.tablereq{
+    border-color: black;
+    color: black;
+}
+table{
+    border: 1px solid black;
+    border-radius: 20px;
+    border-spacing: 0;
+    overflow: hidden; 
+  }
+th{
+    text-align: center;
+  }
+td {
+    text-align: center;
+    align-items: center;
+    padding:8px 50px;
+    border-top: 1px solid black;
+    background-color: gray;
+}
+
+select{
+    align-items: center;
+    background: transparent;
+    border: none;
+    outline: none;
+}

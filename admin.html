@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="mainhead">
+    <nav>
+    		<ul style="margin-left: 200px;">
+        		<li><a href="./main.html">Заявки</a></li>
+						<li><a href="../gallery/gallery.html">Группы</a></li>
+        		<li><a href="../feedback/feedback.html">Вопросы</a></li>
+    		</ul>
+    </nav>
+
+		<div class="admin_and_exit">
+    		<p class="text">Admin</p>
+    		<button type="button">Выход</button>
+		</div>
+    </header>
+    <main>
+        <section>
+            <div class="tips_stat">
+                <h1>Заявки</h1>
+                <div class="status">
+                    <button>Все статусы</button>
+                    <button>Новая</button>
+                    <button>В работе</button>
+                    <button>Подтверждена</button>
+                    <button>Отклонена</button>
+                </div>
+                <div class="tips">
+                    <button>Все типы</button>
+                    <button>Обычная</button>
+                    <button>Одиночная</button>
+                    <button>Компания</button>
+                    <button>Событие</button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="requestsdiv">
+                <table class="tablereq">
+                    <thead>
+                    <tr>
+                        <th>Имя</th>
+                        <th>Контакт</th>
+                        <th>Тип</th>
+                        <th>Формат</th>
+                        <th>Чел.</th>
+                        <th>Статус</th>
+                        <th>Мастер</th>
+                        <th>Создана</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        <tr>
+                            <td><a>Бурмалда</a></td>
+                            <td>@plotkin.exe</td>
+                            <td>Обычная</td>
+                            <td>День</td>
+                            <td>2</td>
+                            <td><span>Новая</span></td>
+                            <td>
+                                <select>
+                                    <option value="">-</option>
+                                    <option>бурмалда<option>
+                                </select>
+                            </td>
+                            <td>28.11.2026, 14:88</td>
+                        </tr>
+                        </tbody>
+                    </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
