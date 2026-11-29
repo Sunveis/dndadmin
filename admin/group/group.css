@@ -1,0 +1,114 @@
+.mainhead {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+	background-color: black;
+	
+}
+
+nav ul {
+	display: flex;
+	gap: 25px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	text-decoration: none;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+}
+
+
+.text{
+    color: white;
+}
+.admin_and_exit {
+	display: flex;
+	align-items: center;
+	gap: 25px;
+}
+
+.admin_and_exit ul {
+	display: flex;
+	gap: 15px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.admin_and_exit button {
+	padding: 10px 20px;
+	background-color: #14100E;
+	color: white;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.Group_date{
+    margin-left: 200px;
+    margin-top: 100px;
+}
+
+
+.date_div{
+    flex-direction: column;	
+	gap:10px;
+}
+.datte_label{
+    padding: 14px 16px;
+	background-color: gray;
+	color: black;
+	border: 2px solid black;
+	border-radius: 20px;
+}
+
+.grouptabediv{
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.grouptabediv h1{
+    margin-top: 50px;
+}
+
+.grouptable_day{
+    margin-top: 20px;
+    border-color: black;
+    color: black;
+}
+.grouptable_evening{
+    margin-top: 20px;
+    border-color: black;
+    color: black;
+}
+table{
+    border: 1px solid black;
+    border-radius: 20px;
+    border-spacing: 0;
+    overflow: hidden; 
+  }
+th{
+    text-align: center;
+  }
+td {
+    text-align: center;
+    align-items: center;
+    padding:8px 50px;
+    border-top: 1px solid black;
+    background-color: gray;
+}
+
+select{
+    align-items: center;
+    background: transparent;
+    border: none;
+    outline: none;
+}

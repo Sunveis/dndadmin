@@ -1,0 +1,114 @@
+.mainhead {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px;
+	background-color: black;
+	
+}
+
+nav ul {
+	display: flex;
+	gap: 25px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	text-decoration: none;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+}
+
+
+.text{
+    color: white;
+}
+.admin_and_exit {
+	display: flex;
+	align-items: center;
+	gap: 25px;
+}
+
+.admin_and_exit ul {
+	display: flex;
+	gap: 15px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.admin_and_exit button {
+	padding: 10px 20px;
+	background-color: #14100E;
+	color: white;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.Contact_M{
+    margin-left: 200px;
+    margin-top: 100px;
+}
+
+
+.master_img{
+    width:200px; 
+    height:300px;
+    border-radius: 50px;
+}
+.master_flomaster{
+    padding: 20px;
+    width: 800px;
+    border-radius:50px;
+    background-color: black;
+    margin-top: 50px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.master {
+    display: flex;
+    gap: 10px;
+}
+
+.master_info {
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.master_info h1,
+.master_info h2 {
+    margin:30px;
+    margin-bottom: 0px;
+}
+
+.contact_link {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.contact img{
+    width: 30px;
+    height: 30px;
+}
+.contact_link ul {
+    padding-top: 20px;
+    margin-left: 50px;
+	display: flex;
+	gap: 15x;
+	list-style: none;
+}
+
+.tele2{
+    color: gray;
+    padding-top: 10px;
+    margin-left: 50px;
+}

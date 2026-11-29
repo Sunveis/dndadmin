@@ -3,7 +3,7 @@ function checkLogin() {
     const password = document.getElementById('password').value;
 
     if (login === 'admin' && password === 'admin') {
-        window.location.href = './admin.html';
+        window.location.href = './admin/admin.html';
     } else {
         alert('Неверный логин или пароль!');
     }
