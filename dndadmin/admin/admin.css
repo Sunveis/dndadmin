@@ -53,7 +53,7 @@ nav a {
 }
 
 .tips_stat{
-    margin-left: 200px;
+    margin-left: 50px;
     margin-top: 100px;
 }
 .status button,
@@ -68,8 +68,9 @@ nav a {
 }
 
 .requestsdiv{
-    margin-left: 200px;
+    margin-left: 50px;
     margin-top: 20px;
+	margin-right: 50px;
 }
 
 .tablereq{
@@ -84,7 +85,7 @@ table{
   }
 th{
     text-align: center;
-  }
+}
 td {
     text-align: center;
     align-items: center;
@@ -98,4 +99,9 @@ select{
     background: transparent;
     border: none;
     outline: none;
+}
+
+.status button.active,
+.tips button.active{
+    background-color: gray;
 }

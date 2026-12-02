@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="group.css">
+    <title>Group</title>
+</head>
+<body>
+    <header class="mainhead">
+    <nav>
+    		<ul style="margin-left: 200px;">
+        		<li><a href="../admin.html">Заявки</a></li>
+				<li><a href="./group.html">Группы</a></li>
+        		<li><a href="../question/question.html">Вопросы</a></li>
+                <li><a href="../contact_master/contact_master.html">Контакты Мастеров</a></li>
+    		</ul>
+    </nav>
+
+		<div class="admin_and_exit">
+    		<p class="text">Admin</p>
+    		<button type="button">Выход</button>
+		</div>
+    </header>
+    <main>
+        <section>
+            <div class="Group_date">
+                <h1>Группы</h1>
+                <div class="date_div">
+                    <label class="datte_label">
+                        <span>Дата</span>
+                        <input type="date" name="date">
+                    </label>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="grouptabediv">
+                <h1>12:00-17:00</h1>
+                <table class="grouptable_day">
+                    <thead>
+                    <tr>
+                        <th>Имя</th>
+                        <th>Контакт</th>
+                        <th>Тип</th>
+                        <th>Формат</th>
+                        <th>Чел.</th>
+                        <th>Статус</th>
+                        <th>Мастер</th>
+                        <th>Создана</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+                    </table>
+            </div>
+        </section>
+        <section>
+            <div class="grouptabediv">
+                <h1>18:30-23:30</h1>
+                <table class="grouptable_evening">
+                    <thead>
+                        <tr>
+                            <th>Имя</th>
+                            <th>Контакт</th>
+                            <th>Тип</th>
+                            <th>Формат</th>
+                            <th>Чел.</th>
+                            <th>Статус</th>
+                            <th>Мастер</th>
+                            <th>Создана</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="../../api-config.js"></script>
+    <script src="../common.js"></script>
+    <script src="./group.js"></script>
+</body>
+</html>
