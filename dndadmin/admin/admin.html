@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="admin.css">
-    <title>Document</title>
+    <title>Admin</title>
 </head>
 <body>
     <header class="mainhead">
     <nav>
     		<ul style="margin-left: 200px;">
-        		<li><a href="./main.html">Заявки</a></li>
+        		<li><a href="./admin.html">Заявки</a></li>
                 <li><a href="./group/group.html">Группы</a></li>
-        		<li><a href="./feedback/feedback.html">Вопросы</a></li>
+        		<li><a href="./question/question.html">Вопросы</a></li>
                 <li><a href="./contact_master/contact_master.html">Контакты Мастеров</a></li>
     		</ul>
     </nav>
@@ -30,8 +30,6 @@
                     <button>Все статусы</button>
                     <button>Новая</button>
                     <button>В работе</button>
-                    <button>Подтверждена</button>
-                    <button>Отклонена</button>
                 </div>
                 <div class="tips">
                     <button>Все типы</button>
@@ -46,37 +44,26 @@
             <div class="requestsdiv">
                 <table class="tablereq">
                     <thead>
-                    <tr>
-                        <th>Имя</th>
-                        <th>Контакт</th>
-                        <th>Тип</th>
-                        <th>Формат</th>
-                        <th>Чел.</th>
-                        <th>Статус</th>
-                        <th>Мастер</th>
-                        <th>Создана</th>
-                    </tr>
-                </thead>
-                <tbody>
                         <tr>
-                            <td><a>Бурмалда</a></td>
-                            <td>@plotkin.exe</td>
-                            <td>Обычная</td>
-                            <td>День</td>
-                            <td>2</td>
-                            <td><span>Новая</span></td>
-                            <td>
-                                <select>
-                                    <option value="">-</option>
-                                    <option>бурмалда<option>
-                                </select>
-                            </td>
-                            <td>28.11.2026, 14:88</td>
+                            <th>Имя</th>
+                            <th>Контакт</th>
+                            <th>Тип</th>
+                            <th>Формат</th>
+                            <th>Дата</th>
+                            <th>Чел.</th>
+                            <th>Статус</th>
+                            <th>Мастер</th>
+                            <th>Создана</th>
+                            <th>Детали</th>
                         </tr>
-                        </tbody>
-                    </table>
+                    </thead>
+                    <tbody></tbody>
+                </table>
             </div>
         </section>
     </main>
+    <script src="../api-config.js"></script>
+    <script src="./common.js"></script>
+    <script src="./requests.js"></script>
 </body>
 </html>

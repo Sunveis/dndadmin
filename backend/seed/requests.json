@@ -1,0 +1,5 @@
+[
+  { "id": 1,  "name": "Бурмалда",   "contact": "@plotkin.exe", "type": "Обычная",   "format": "День",  "people": 2, "status": "В работе",        "master": "",              "date": "2026-12-05", "created": "2026-11-28T14:00" },
+  { "id": 2,  "name": "Тарас",      "contact": "@taras_dm",    "type": "Одиночная", "format": "Вечер", "people": 1, "status": "В работе",        "master": "",              "date": "2026-12-05", "created": "2026-11-28T15:20" },
+  { "id": 3,  "name": "Лия",        "contact": "@liya_rogue",  "type": "Компания",  "format": "Вечер", "people": 5, "status": "В работе",     "master": "Huss Huss",     "date": "2026-12-05", "created": "2026-11-27T19:05" }
+]
