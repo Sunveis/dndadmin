@@ -71,14 +71,20 @@
         const summary = el('summary', 'Подробнее');
         details.appendChild(summary);
 
+        const isEvent = request.type === 'Событие';
         const labels = {
-            company: 'Название события',
+            company: 'Компания',
             experience: 'Опыт',
             first_time: 'Играет впервые',
-            persona: 'Персонаж',
-            taboo: 'Пожелания и запретные темы',
-            comment: 'Комментарий',
+            persona: 'Подготовка персонажа',
+            taboo: 'Запрещённые темы и пожелания',
+            comment: isEvent ? 'Пожелания по сценарию' : 'Комментарий',
             source: 'Страница сайта'
+        };
+        // Значения из формы приходят кодами (novice, prepare...), администратору показываем текст формы.
+        const valueNames = {
+            experience: { novice: 'Новичок', experienced: 'Опытный', mixed: 'Смешанная группа' },
+            persona: { prepare: 'Создам заранее', onsite: 'Выберу на месте' }
         };
         const data = request.details || {};
         let hasContent = false;
@@ -87,7 +93,8 @@
             if (value === '' || value === null || value === undefined || value === false) return;
             hasContent = true;
             const line = el('p');
-            const displayValue = value === true ? 'Да' : value;
+            const names = valueNames[key] || {};
+            const displayValue = value === true ? 'Да' : (names[value] || value);
             line.textContent = (labels[key] || key) + ': ' + displayValue;
             details.appendChild(line);
         });
@@ -119,7 +126,7 @@
 
         const masterCell = el('td');
         if (handlers.onMaster) {
-            masterCell.appendChild(makeSelect(masters, request.master, value => handlers.onMaster(request, value), '—'));
+            masterCell.appendChild(makeSelect(masters, request.master, value => handlers.onMaster(request, value), '---'));
         } else {
             masterCell.textContent = request.master || '—';
         }

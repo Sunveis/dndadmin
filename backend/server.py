@@ -446,6 +446,8 @@ class DNDHandler(BaseHTTPRequestHandler):
             people = 1
         else:
             people = parse_people(data.get("people"), 2)
+        if request_type == "Компания" and people < 5:
+            raise FieldError("people", "Вариант «Своя компания» доступен от 5 человек. Для меньшей группы выберите обычную запись.")
 
         request_date = clean_text(data.get("date"), 10, "дата")
         if request_date:
